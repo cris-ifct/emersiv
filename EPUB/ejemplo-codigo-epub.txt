@@ -1,0 +1,15 @@
+<par>
+<text src="chapter_001.xhtml#c01w00001"/>
+<audio
+src="audio/mobydick_001_002_melville.wav"
+clipBegin="0:00:29.269"
+clipEnd="0:00:29.441"/>
+</par>
+
+<par>
+<text src="chapter_001.xhtml#c01w00002"/>
+<audio
+src="audio/mobydick_001_002_melville.wav"
+clipBegin="0:00:29.441"
+clipEnd="0:00:29.640"/>
+</par>
